@@ -1,0 +1,25 @@
+Examples of Recommendation Engines and Their Uses
+
+A recommendation engine is a system that suggests items to users based on their interests, preferences, or past behavior.
+
+Netflix
+Recommends movies and TV shows based on viewing history.
+Helps users find content they may enjoy.
+Amazon
+Suggests products based on previous purchases and searches.
+Makes online shopping easier and faster.
+YouTube
+Recommends videos according to watched videos and user interests.
+Keeps users engaged with relevant content.
+Spotify
+Suggests songs, albums, and playlists based on listening habits.
+Helps users discover new music.
+Instagram/Facebook
+Recommends friends, pages, groups, and posts.
+Improves the social media experience.
+Online Learning Platforms (Coursera, Udemy)
+Recommend courses based on a learner’s interests and completed courses.
+Helps students find useful learning content.
+
+Conclusion:
+Recommendation engines are used in entertainment, shopping, social media, and education platforms to provide personalized suggestions and improve user comfort and experience.
